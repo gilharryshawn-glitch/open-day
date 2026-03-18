@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Links</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#">Stellar Links</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#customerMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="customerMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Rates</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Support</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Contact Us</a></li>
+                            <li><a class="dropdown-item" href="#">Help</a></li>
+                            <li><a class="dropdown-item" href="#">FAQ</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <button class="btn btn-outline-light ms-2" id="themeToggle" onclick="toggleTheme()">🌙</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="bg-body-tertiary py-5">
+            <div class="container text-center py-5">
+                <span class="badge bg-primary mb-3 fs-6">🚀 Now Available Across Corozal</span>
+                <h1 class="display-3 fw-bold">Internet That Moves<br>at the Speed of
+                    <span class="text-primary">Light</span>
+                </h1>
+                <p class="lead display-6 text-body mx-auto mt-3" style="max-width: 600px;">
+                    Experience ultra-fast fiber optic internet with speeds up to 10 Gbps,
+                    99.99% uptime, and award-winning 24/7 customer support.
+                </p>
+                <div class="mt-4">
+                    <a href="#" class="btn btn-primary btn-lg me-2">View Plans &amp; Pricing</a>
+                    <a href="#" class="btn btn-outline-primary btn-lg">Talk to Us</a>
+                </div>
+
+                <!-- Stats -->
+                <div class="row g-4 mt-5">
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="fs-3 fw-bold text-primary">10 Gbps</div>
+                                <div class="text-muted small">Max Download Speed</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="fs-3 fw-bold text-primary">99.99%</div>
+                                <div class="text-muted small">Network Uptime</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="fs-3 fw-bold text-primary">2000</div>
+                                <div class="text-muted small">Happy Customers</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="fs-3 fw-bold text-primary">24/7</div>
+                                <div class="text-muted small">Expert Support</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="carouselExampleAutoplaying" class="carousel slide col-6 offset-3" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="stell.png" class="d-block w-100" alt="stell">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="cr7.jpeg" class="d-block w-100" alt="cr7">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="cr7.jpeg" class="d-block w-100" alt="cr7">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function toggleTheme() {
+            const html = document.documentElement;
+            const btn = document.getElementById('themeToggle');
+            if (html.getAttribute('data-bs-theme') === 'dark') {
+                html.removeAttribute('data-bs-theme');
+                btn.textContent = '🌙';
+            } else {
+                html.setAttribute('data-bs-theme', 'dark');
+                btn.textContent = '☀️';
+            }
+        }
+    </script>
+
+</body>
+
+</html>
